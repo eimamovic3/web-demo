@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web stranice za lokalne firme</title>
+<meta name="description" content="Izrada jednostavnih web stranica za frizere, restorane i male firme u Sarajevu. Primjeri rada i paketi od 200 KM.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--ink:light-dark(#151312,#f1ede8);--panel:light-dark(#fff,#221f1c);--brick:#c8371e;--mut:light-dark(#5c5650,#b8b0a8)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(36px,6vw,80px) max(5vw,16px)}.in{max-width:1180px;margin:0 auto}
+h1,h2,h3{line-height:1.05;margin:0 0 .4em;font-weight:800}h1{font-size:clamp(36px,6vw,58px)}h2{font-size:clamp(28px,4vw,40px)}h3{font-size:22px}
+a{color:inherit}
+header{background:var(--brick);color:#fff}header p{font-size:19px;max-width:36em;color:#ffe3dc}
+.btn{display:inline-block;background:#151312;color:#fff;text-decoration:none;font-weight:800;border-radius:10px;padding:14px 24px;margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:20px}
+.card{background:var(--panel);border-radius:16px;padding:24px;text-decoration:none;display:block}
+.card:hover{outline:3px solid var(--brick)}
+.sw{height:150px;border-radius:10px;margin-bottom:16px;display:flex;align-items:flex-end;padding:14px;color:#fff;font-weight:800;font-size:22px}
+.card p{color:var(--mut);margin:0}
+.price{font-size:40px;font-weight:800;color:var(--brick);margin:6px 0}
+ul{padding-left:20px;margin:10px 0 0}li{margin:4px 0}
+footer{background:#151312;color:#d8d2cb;font-size:15px}
+</style>
+</head>
+<body>
+<header class="band"><div class="in">
+<h1>Web stranice za frizere, restorane i male firme u Sarajevu</h1>
+<p>Jednostavna, brza stranica koja radi na mobitelu: vaše usluge i cijene, radno vrijeme, lokacija i online zakazivanje. Gotovo za 5 do 10 dana.</p>
+<a class="btn" href="#kontakt">Javite se</a>
+</div></header>
+
+<section class="band"><div class="in">
+<h2>Primjeri rada</h2>
+<p>Demo stranice za izmišljene firme. Vaša stranica dobija vaše ime, fotografije i cijene.</p>
+<div class="grid">
+<a class="card" href="frizer/"><div class="sw" style="background:#123c3a">Studio Vlas</div><h3>Frizerski salon</h3><p>Usluge s cijenama, galerija, radno vrijeme i online zakazivanje termina.</p></a>
+<a class="card" href="restoran/"><div class="sw" style="background:#7a1f1a">Sofra i žar</div><h3>Restoran</h3><p>Jelovnik po kategorijama, dnevni meni i rezervacija stola.</p></a>
+</div>
+</div></section>
+
+<section class="band" style="background:var(--panel)"><div class="in">
+<h2>Paketi</h2>
+<div class="grid">
+<div><h3>Start</h3><div class="price">200 KM</div><ul><li>Jedna stranica: o firmi, usluge i cijene, radno vrijeme, kontakt, mapa</li><li>Linkovi na Instagram i Facebook</li><li>Gotovo za 5 dana</li></ul></div>
+<div><h3>Biznis</h3><div class="price">350 KM</div><ul><li>Sve iz Starta</li><li>Do 5 podstranica i galerija</li><li>Forma za upit ili zakazivanje na mail</li><li>Sređen Google Business profil</li></ul></div>
+<div><h3>Plus</h3><div class="price">550 KM</div><ul><li>Sve iz Biznisa</li><li>Jelovnik ili cjenovnik koji sami mijenjate</li><li>Bosanski i engleski jezik</li><li>Online rezervacije</li></ul></div>
+</div>
+<p style="margin-top:24px">Hosting je za jednostavne stranice besplatan, plaćate samo domenu. Održavanje 30 KM mjesečno. Prve tri firme dobijaju 30% popusta.</p>
+</div></section>
+
+<footer class="band" id="kontakt"><div class="in">
+<h2 style="color:#fff">Kontakt</h2>
+<p>Emir, student Elektrotehničkog fakulteta u Sarajevu<br>Telefon i Viber: +387 64 425 0938<br>Email: eimamovic05@gmail.com</p>
+</div></footer>
+</body>
+</html>
